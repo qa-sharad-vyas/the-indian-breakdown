@@ -8,7 +8,8 @@
 
 ## Current Checkpoint
 
-- **Status:** **v2 Remotion Master & Trailer Complete and QA-Verified.**
+- **Status:** **v2 Remotion Master & Trailer Complete and QA-Verified; Code/Docs Pushed to GitHub (`main`).**
+- **Git Repository:** `https://github.com/qa-sharad-vyas/the-indian-breakdown` (`main` branch; excludes `.mp4`, `.wav`, `.mp3`, `.ai-memory/`, `.venv/`, `build/`, `node_modules/`, `remotion/build_bundle/`, `remotion/public/`).
 - **Master Video:** `episodes/ep01/export/TIB_E01_1080p.mp4` (`683.60 s` / `11m 23.60s`, `225.03 MiB`, `1920x1080 @ 30.00 fps`, `H.264 yuv420p bt709`, `AAC 48000 Hz stereo`, `-13.9 LUFS`, `-1.5 dBFS` peak, embedded `mov_text` Hinglish subtitle stream + `+faststart`).
 - **Teaser Trailer:** `episodes/ep01/export/TIB_E01_Trailer.mp4` (`26.50 s`, `10.11 MiB`, `1920x1080 @ 30.00 fps`, `H.264 yuv420p`, `AAC 48000 Hz stereo`).
 - **External Assets:** `subtitles/TIB_E01_Hinglish.srt` (`81` cues), `export/TIB_E01_Thumbnail_Draft.jpg`, `publishing/description.md`, `research/source-register.md`, `assets/licenses/asset-register.csv`, `qa/QA_Report.md`.
