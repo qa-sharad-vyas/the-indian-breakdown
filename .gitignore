@@ -1,0 +1,9 @@
+.ai-memory/
+.venv/
+node_modules/
+episodes/*/build/
+episodes/*/remotion/build_bundle/
+episodes/*/remotion/public/
+*.mp4
+*.wav
+*.mp3

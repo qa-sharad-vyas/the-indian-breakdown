@@ -1,0 +1,577 @@
+{
+  "fps": 30,
+  "totalFrames": 20508,
+  "totalSeconds": 683.6,
+  "scenes": [
+    {
+      "scene": "SC01",
+      "title": "The \u20b91 Lakh Salary Reality Check (Hook)",
+      "fictionalOverlay": true,
+      "startFrame": 0,
+      "durationInFrames": 1646,
+      "beats": [
+        {
+          "id": "sc01_b01",
+          "visual": "visuals/sc01_01_phone.jpg",
+          "motion": "zoom_in",
+          "overlay": "toast_credit",
+          "fromFrame": 0,
+          "durationInFrames": 318,
+          "globalStartFrame": 0,
+          "durationSeconds": 10.6
+        },
+        {
+          "id": "sc01_b02",
+          "visual": "visuals/sc01_02_commuter.jpg",
+          "motion": "pan_right",
+          "overlay": "bal_100k",
+          "fromFrame": 318,
+          "durationInFrames": 135,
+          "globalStartFrame": 318,
+          "durationSeconds": 4.5
+        },
+        {
+          "id": "sc01_b03",
+          "visual": "visuals/sc01_03_table.jpg",
+          "motion": "zoom_out",
+          "overlay": "deductions",
+          "fromFrame": 453,
+          "durationInFrames": 202,
+          "globalStartFrame": 453,
+          "durationSeconds": 6.733
+        },
+        {
+          "id": "sc01_b04",
+          "visual": "visuals/sc01_04_amit_night.jpg",
+          "motion": "pan_left",
+          "overlay": "bal_2k",
+          "fromFrame": 655,
+          "durationInFrames": 197,
+          "globalStartFrame": 655,
+          "durationSeconds": 6.567
+        },
+        {
+          "id": "sc01_b05",
+          "visual": "graphic:hook_countdown",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 852,
+          "durationInFrames": 621,
+          "globalStartFrame": 852,
+          "durationSeconds": 20.7
+        },
+        {
+          "id": "sc01_b06",
+          "visual": "graphic:title_sting",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 1473,
+          "durationInFrames": 173,
+          "globalStartFrame": 1473,
+          "durationSeconds": 5.767
+        }
+      ]
+    },
+    {
+      "scene": "SC02",
+      "title": "Salary Is Not Financial Freedom (PLFS 2025)",
+      "fictionalOverlay": false,
+      "startFrame": 1646,
+      "durationInFrames": 2260,
+      "beats": [
+        {
+          "id": "sc02_b01",
+          "visual": "graphic:ch02_title",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 0,
+          "durationInFrames": 281,
+          "globalStartFrame": 1646,
+          "durationSeconds": 9.367
+        },
+        {
+          "id": "sc02_b02",
+          "visual": "graphic:plfs_salary",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 281,
+          "durationInFrames": 697,
+          "globalStartFrame": 1927,
+          "durationSeconds": 23.233
+        },
+        {
+          "id": "sc02_b03",
+          "visual": "visuals/sc02_01_metro.jpg",
+          "motion": "pan_right",
+          "overlay": "sc02_tag",
+          "fromFrame": 978,
+          "durationInFrames": 193,
+          "globalStartFrame": 2624,
+          "durationSeconds": 6.433
+        },
+        {
+          "id": "sc02_b04",
+          "visual": "visuals/sc02_03_family_table.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc02_tag",
+          "fromFrame": 1171,
+          "durationInFrames": 378,
+          "globalStartFrame": 2817,
+          "durationSeconds": 12.6
+        },
+        {
+          "id": "sc02_b05",
+          "visual": "visuals/sc02_02_office.jpg",
+          "motion": "pan_left",
+          "overlay": "sc02_tag",
+          "fromFrame": 1549,
+          "durationInFrames": 439,
+          "globalStartFrame": 3195,
+          "durationSeconds": 14.633
+        },
+        {
+          "id": "sc02_b06",
+          "visual": "graphic:cashflow_vs_salary",
+          "motion": "zoom_out",
+          "overlay": "none",
+          "fromFrame": 1988,
+          "durationInFrames": 272,
+          "globalStartFrame": 3634,
+          "durationSeconds": 9.067
+        }
+      ]
+    },
+    {
+      "scene": "SC03",
+      "title": "Actual Cash-Flow Breakdown (Fictional Case Study)",
+      "fictionalOverlay": true,
+      "startFrame": 3906,
+      "durationInFrames": 2592,
+      "beats": [
+        {
+          "id": "sc03_b01",
+          "visual": "visuals/sc03_01_apartment.jpg",
+          "motion": "zoom_in",
+          "overlay": "fict_badge",
+          "fromFrame": 0,
+          "durationInFrames": 293,
+          "globalStartFrame": 3906,
+          "durationSeconds": 9.767
+        },
+        {
+          "id": "sc03_b02",
+          "visual": "visuals/sc03_02_car_keys.jpg",
+          "motion": "pan_right",
+          "overlay": "fict_emi",
+          "fromFrame": 293,
+          "durationInFrames": 406,
+          "globalStartFrame": 4199,
+          "durationSeconds": 13.533
+        },
+        {
+          "id": "sc03_b03",
+          "visual": "graphic:amit_stage1",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 699,
+          "durationInFrames": 57,
+          "globalStartFrame": 4605,
+          "durationSeconds": 1.9
+        },
+        {
+          "id": "sc03_b04",
+          "visual": "visuals/sc03_03_groceries.jpg",
+          "motion": "zoom_out",
+          "overlay": "fict_house",
+          "fromFrame": 756,
+          "durationInFrames": 228,
+          "globalStartFrame": 4662,
+          "durationSeconds": 7.6
+        },
+        {
+          "id": "sc03_b05",
+          "visual": "visuals/sc01_03_table.jpg",
+          "motion": "pan_left",
+          "overlay": "fict_fam",
+          "fromFrame": 984,
+          "durationInFrames": 329,
+          "globalStartFrame": 4890,
+          "durationSeconds": 10.967
+        },
+        {
+          "id": "sc03_b06",
+          "visual": "graphic:amit_stage2",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 1313,
+          "durationInFrames": 186,
+          "globalStartFrame": 5219,
+          "durationSeconds": 6.2
+        },
+        {
+          "id": "sc03_b07",
+          "visual": "visuals/sc03_04_mechanic.jpg",
+          "motion": "zoom_in",
+          "overlay": "fict_shock",
+          "fromFrame": 1499,
+          "durationInFrames": 355,
+          "globalStartFrame": 5405,
+          "durationSeconds": 11.833
+        },
+        {
+          "id": "sc03_b08",
+          "visual": "graphic:amit_ledger",
+          "motion": "zoom_out",
+          "overlay": "none",
+          "fromFrame": 1854,
+          "durationInFrames": 738,
+          "globalStartFrame": 5760,
+          "durationSeconds": 24.6
+        }
+      ]
+    },
+    {
+      "scene": "SC04",
+      "title": "The Silent Factor: Inflation (CPI Nov 2026)",
+      "fictionalOverlay": false,
+      "startFrame": 6498,
+      "durationInFrames": 2247,
+      "beats": [
+        {
+          "id": "sc04_b01",
+          "visual": "visuals/sc04_01_market.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc04_tag",
+          "fromFrame": 0,
+          "durationInFrames": 232,
+          "globalStartFrame": 6498,
+          "durationSeconds": 7.733
+        },
+        {
+          "id": "sc04_b02",
+          "visual": "graphic:inflation_nov2026",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 232,
+          "durationInFrames": 459,
+          "globalStartFrame": 6730,
+          "durationSeconds": 15.3
+        },
+        {
+          "id": "sc04_b03",
+          "visual": "visuals/sc04_02_receipts.jpg",
+          "motion": "pan_right",
+          "overlay": "sc04_basket",
+          "fromFrame": 691,
+          "durationInFrames": 458,
+          "globalStartFrame": 7189,
+          "durationSeconds": 15.267
+        },
+        {
+          "id": "sc04_b04",
+          "visual": "visuals/sc04_03_petrol.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc04_tag",
+          "fromFrame": 1149,
+          "durationInFrames": 603,
+          "globalStartFrame": 7647,
+          "durationSeconds": 20.1
+        },
+        {
+          "id": "sc04_b05",
+          "visual": "graphic:purchasing_power",
+          "motion": "zoom_out",
+          "overlay": "none",
+          "fromFrame": 1752,
+          "durationInFrames": 495,
+          "globalStartFrame": 8250,
+          "durationSeconds": 16.5
+        }
+      ]
+    },
+    {
+      "scene": "SC05",
+      "title": "Debt & EMI Commitments (RBI FSR 2026)",
+      "fictionalOverlay": false,
+      "startFrame": 8745,
+      "durationInFrames": 2683,
+      "beats": [
+        {
+          "id": "sc05_b01",
+          "visual": "visuals/sc05_01_housing.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc05_tag",
+          "fromFrame": 0,
+          "durationInFrames": 245,
+          "globalStartFrame": 8745,
+          "durationSeconds": 8.167
+        },
+        {
+          "id": "sc05_b02",
+          "visual": "visuals/sc05_02_electronics.jpg",
+          "motion": "pan_left",
+          "overlay": "sc05_tag",
+          "fromFrame": 245,
+          "durationInFrames": 561,
+          "globalStartFrame": 8990,
+          "durationSeconds": 18.7
+        },
+        {
+          "id": "sc05_b03",
+          "visual": "graphic:rbi_debt_donut",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 806,
+          "durationInFrames": 745,
+          "globalStartFrame": 9551,
+          "durationSeconds": 24.833
+        },
+        {
+          "id": "sc05_b04",
+          "visual": "visuals/sc05_03_calendar.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc05_tag",
+          "fromFrame": 1551,
+          "durationInFrames": 568,
+          "globalStartFrame": 10296,
+          "durationSeconds": 18.933
+        },
+        {
+          "id": "sc05_b05",
+          "visual": "graphic:emi_calendar",
+          "motion": "zoom_out",
+          "overlay": "none",
+          "fromFrame": 2119,
+          "durationInFrames": 564,
+          "globalStartFrame": 10864,
+          "durationSeconds": 18.8
+        }
+      ]
+    },
+    {
+      "scene": "SC06",
+      "title": "Lifestyle Inflation Explained",
+      "fictionalOverlay": true,
+      "startFrame": 11428,
+      "durationInFrames": 1986,
+      "beats": [
+        {
+          "id": "sc06_b01",
+          "visual": "visuals/sc06_01_phones.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc06_tag",
+          "fromFrame": 0,
+          "durationInFrames": 649,
+          "globalStartFrame": 11428,
+          "durationSeconds": 21.633
+        },
+        {
+          "id": "sc06_b02",
+          "visual": "visuals/sc06_02_restaurant.jpg",
+          "motion": "pan_right",
+          "overlay": "sc06_tag",
+          "fromFrame": 649,
+          "durationInFrames": 636,
+          "globalStartFrame": 12077,
+          "durationSeconds": 21.2
+        },
+        {
+          "id": "sc06_b03",
+          "visual": "graphic:lifestyle_staircase",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 1285,
+          "durationInFrames": 359,
+          "globalStartFrame": 12713,
+          "durationSeconds": 11.967
+        },
+        {
+          "id": "sc06_b04",
+          "visual": "visuals/sc06_03_suitcases.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc06_tag",
+          "fromFrame": 1644,
+          "durationInFrames": 342,
+          "globalStartFrame": 13072,
+          "durationSeconds": 11.4
+        }
+      ]
+    },
+    {
+      "scene": "SC07",
+      "title": "The Credit Card Minimum-Due Illusion (RBI Directions)",
+      "fictionalOverlay": false,
+      "startFrame": 13414,
+      "durationInFrames": 1542,
+      "beats": [
+        {
+          "id": "sc07_b01",
+          "visual": "visuals/sc07_crop_phone.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc07_tag",
+          "fromFrame": 0,
+          "durationInFrames": 352,
+          "globalStartFrame": 13414,
+          "durationSeconds": 11.733
+        },
+        {
+          "id": "sc07_b02",
+          "visual": "graphic:credit_card_illusion",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 352,
+          "durationInFrames": 652,
+          "globalStartFrame": 13766,
+          "durationSeconds": 21.733
+        },
+        {
+          "id": "sc07_b03",
+          "visual": "graphic:billing_cycle",
+          "motion": "pan_right",
+          "overlay": "none",
+          "fromFrame": 1004,
+          "durationInFrames": 333,
+          "globalStartFrame": 14418,
+          "durationSeconds": 11.1
+        },
+        {
+          "id": "sc07_b04",
+          "visual": "visuals/sc07_crop_calendar.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc07_tag",
+          "fromFrame": 1337,
+          "durationInFrames": 205,
+          "globalStartFrame": 14751,
+          "durationSeconds": 6.833
+        }
+      ]
+    },
+    {
+      "scene": "SC08",
+      "title": "Not Everything Is a Discipline Problem (HCES 2023\u201324)",
+      "fictionalOverlay": false,
+      "startFrame": 14956,
+      "durationInFrames": 2140,
+      "beats": [
+        {
+          "id": "sc08_b01",
+          "visual": "visuals/sc02_03_family_table.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc08_tag",
+          "fromFrame": 0,
+          "durationInFrames": 584,
+          "globalStartFrame": 14956,
+          "durationSeconds": 19.467
+        },
+        {
+          "id": "sc08_b02",
+          "visual": "graphic:hces_consumption",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 584,
+          "durationInFrames": 568,
+          "globalStartFrame": 15540,
+          "durationSeconds": 18.933
+        },
+        {
+          "id": "sc08_b03",
+          "visual": "graphic:reality_pillars",
+          "motion": "pan_right",
+          "overlay": "none",
+          "fromFrame": 1152,
+          "durationInFrames": 532,
+          "globalStartFrame": 16108,
+          "durationSeconds": 17.733
+        },
+        {
+          "id": "sc08_b04",
+          "visual": "visuals/sc04_crop_veggies.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc08_tag",
+          "fromFrame": 1684,
+          "durationInFrames": 456,
+          "globalStartFrame": 16640,
+          "durationSeconds": 15.2
+        }
+      ]
+    },
+    {
+      "scene": "SC09",
+      "title": "The Final Breakdown: Income vs Flexibility",
+      "fictionalOverlay": true,
+      "startFrame": 17096,
+      "durationInFrames": 2384,
+      "beats": [
+        {
+          "id": "sc09_b01",
+          "visual": "graphic:final_waterfall",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 0,
+          "durationInFrames": 890,
+          "globalStartFrame": 17096,
+          "durationSeconds": 29.667
+        },
+        {
+          "id": "sc09_b02",
+          "visual": "graphic:final_comparison",
+          "motion": "pan_right",
+          "overlay": "none",
+          "fromFrame": 890,
+          "durationInFrames": 599,
+          "globalStartFrame": 17986,
+          "durationSeconds": 19.967
+        },
+        {
+          "id": "sc09_b03",
+          "visual": "visuals/sc01_04_amit_night.jpg",
+          "motion": "zoom_in",
+          "overlay": "sc09_tag",
+          "fromFrame": 1489,
+          "durationInFrames": 635,
+          "globalStartFrame": 18585,
+          "durationSeconds": 21.167
+        },
+        {
+          "id": "sc09_b04",
+          "visual": "visuals/sc05_01_housing.jpg",
+          "motion": "zoom_out",
+          "overlay": "sc09_quote",
+          "fromFrame": 2124,
+          "durationInFrames": 260,
+          "globalStartFrame": 19220,
+          "durationSeconds": 8.667
+        }
+      ]
+    },
+    {
+      "scene": "SC10",
+      "title": "Outro \u2014 What Do You Think?",
+      "fictionalOverlay": false,
+      "startFrame": 19480,
+      "durationInFrames": 1028,
+      "beats": [
+        {
+          "id": "sc10_b01",
+          "visual": "graphic:outro_prompt",
+          "motion": "zoom_in",
+          "overlay": "none",
+          "fromFrame": 0,
+          "durationInFrames": 444,
+          "globalStartFrame": 19480,
+          "durationSeconds": 14.8
+        },
+        {
+          "id": "sc10_b02",
+          "visual": "graphic:outro_brand",
+          "motion": "zoom_out",
+          "overlay": "none",
+          "fromFrame": 444,
+          "durationInFrames": 584,
+          "globalStartFrame": 19924,
+          "durationSeconds": 19.467
+        }
+      ]
+    }
+  ]
+}

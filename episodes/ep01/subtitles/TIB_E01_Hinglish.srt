@@ -1,0 +1,335 @@
+1
+00:00:00,450 --> 00:00:05,466
+Imagine karo. Mahine ki pehli tareekh hai.
+
+2
+00:00:05,526 --> 00:00:10,523
+Aapke phone par notification aata hai: ₹1,00,000 credited.
+
+3
+00:00:10,603 --> 00:00:15,036
+Ek pal ke liye lagta hai ki life finally settle ho rahi hai.
+
+4
+00:00:15,116 --> 00:00:18,409
+Lekin kuch hi dinon mein home loan, car loan,
+
+5
+00:00:18,469 --> 00:00:21,741
+school fees aur ghar ke kharche shuru ho jaate hain.
+
+6
+00:00:21,821 --> 00:00:28,310
+Mahine ke aakhri din aap bank balance check karte ho.
+Sirf ₹2,000.
+
+7
+00:00:28,390 --> 00:00:38,687
+Agar ₹1 lakh mahina kamane ke baad bhi tension khatam nahi hoti,
+
+8
+00:00:38,747 --> 00:00:49,023
+toh problem kahan hai — salary, mehngai, ya commitments?
+
+9
+00:00:49,103 --> 00:00:54,427
+Aaj, The Indian Breakdown par, hum isi sawaal ki sachchai samjhenge.
+
+10
+00:00:54,857 --> 00:00:59,483
+Sabse pehle ek cheez clear karte hain.
+
+11
+00:00:59,543 --> 00:01:04,148
+₹1,00,000 monthly salary India mein koi chhoti salary nahi hai.
+
+12
+00:01:04,228 --> 00:01:15,793
+PLFS 2025: Regular salaried male avg ₹24,217,
+
+13
+00:01:15,853 --> 00:01:27,398
+female avg ₹18,353. ₹1 lakh isse kaafi zyada hai.
+
+14
+00:01:27,478 --> 00:01:33,833
+Lekin ek individual ki financial situation
+sirf uski salary decide nahi karti.
+
+15
+00:01:33,913 --> 00:01:40,139
+Agar ghar mein single earner, education, parents,
+
+16
+00:01:40,199 --> 00:01:46,405
+aur home loan hai — toh kai log income par depend karte hain.
+
+17
+00:01:46,485 --> 00:01:53,746
+Kam salary par bhi responsibilities kam ho sakti hain.
+
+18
+00:01:53,806 --> 00:02:01,046
+Sirf salary number se financial security judge nahi hoti.
+
+19
+00:02:01,126 --> 00:02:05,426
+Salary batati hai aap kitna kamate ho;
+
+20
+00:02:05,486 --> 00:02:09,765
+cash flow batata hai commitments ke baad kitna bachta hai.
+
+21
+00:02:10,195 --> 00:02:19,875
+Fictional example: Amit ki monthly take-home salary
+₹1,00,000 hai.
+
+22
+00:02:19,955 --> 00:02:26,663
+Home loan EMI ₹28,000 • Car ₹12,000 • Personal ₹8,000
+
+23
+00:02:26,723 --> 00:02:33,412
+Sirf 3 loans mein ₹48,000 committed.
+
+24
+00:02:33,492 --> 00:02:35,307
+Teen EMIs ke baad baaki sirf ₹52,000.
+
+25
+00:02:35,387 --> 00:02:42,922
+Grocery ₹12,000 • Utilities ₹4,000
+Transport ₹6,000 • Education ₹8,000.
+
+26
+00:02:43,002 --> 00:02:53,882
+Parents ₹5,000 • Insurance/Health ₹5,000
+Personal & irregular ₹10,000.
+
+27
+00:02:53,962 --> 00:03:00,092
+Total expenditure: ₹98,000.
+Remaining balance: ₹2,000.
+
+28
+00:03:00,172 --> 00:03:06,028
+Agar ₹15,000 ka unexpected medical ya car repair aa jaaye,
+
+29
+00:03:06,088 --> 00:03:11,924
+toh cash flow mein ₹13,000 ka gap ho jayega.
+
+30
+00:03:12,004 --> 00:03:24,062
+Amit ki salary achhi hai, par financial buffer bahut chhota hai.
+
+31
+00:03:24,122 --> 00:03:36,159
+Yeh fictional example fixed commitments ka impact dikhata hai.
+
+32
+00:03:36,589 --> 00:03:40,405
+Humari financial situation par ek silent factor
+
+33
+00:03:40,465 --> 00:03:44,261
+impact karta hai: inflation, yaani mehngai.
+
+34
+00:03:44,341 --> 00:03:51,924
+Nov 2026 official MoSPI CPI: Retail inflation 6.17%
+
+35
+00:03:51,984 --> 00:03:59,546
+aur Food inflation 9.04% (provisional YoY).
+
+36
+00:03:59,626 --> 00:04:14,815
+Illustrative example: ₹10,000 ka food basket
+9.04% badhne par ₹10,904 ka ho jaata hai.
+
+37
+00:04:14,895 --> 00:04:24,893
+Har household ka bill alag hota hai — lekin inflation ke sath
+
+38
+00:04:24,953 --> 00:04:34,932
+same rupee ki purchasing power kam hoti hai.
+
+39
+00:04:35,012 --> 00:04:43,025
+Expenses income se tezi se badhein toh monthly pressure badhta hai.
+
+40
+00:04:43,085 --> 00:04:51,079
+Chhote changes saal bhar mein accumulate hote hain.
+
+41
+00:04:51,509 --> 00:04:55,535
+Ab un teen letters ki baat karte hain jo kai households
+
+42
+00:04:55,595 --> 00:04:59,602
+ke budget ka important hissa hain: E-M-I.
+
+43
+00:04:59,682 --> 00:05:08,971
+Financing bade expense ko installments mein tod deti hai,
+
+44
+00:05:09,031 --> 00:05:18,300
+par har nayi EMI future income ko lock karti hai.
+
+45
+00:05:18,380 --> 00:05:30,727
+RBI FSR (Jun 2026): Household debt 45.5% of GDP (Sep 2025);
+
+46
+00:05:30,787 --> 00:05:43,113
+Non-housing retail loans 58.4% of borrowings (Mar 2026).
+
+47
+00:05:43,193 --> 00:05:52,608
+45.5% macro GDP indicator hai, har family ka EMI ratio nahi.
+
+48
+00:05:52,668 --> 00:06:02,063
+Loans zarooraton ke liye helpful bhi ho sakte hain.
+
+49
+00:06:02,143 --> 00:06:11,305
+Ek EMI affordable lag sakti hai, par kai commitments
+
+50
+00:06:11,365 --> 00:06:20,506
+ek sath budget ko tight kar sakte hain.
+
+51
+00:06:20,936 --> 00:06:31,699
+Income badhne ke sath lifestyle upgrade karna —
+
+52
+00:06:31,759 --> 00:06:42,501
+phone, dining, travel, car — lifestyle inflation kehlata hai.
+
+53
+00:06:42,581 --> 00:06:53,121
+Life improve karna galat nahi hai — par agar expenses bhi
+
+54
+00:06:53,181 --> 00:07:03,701
+utne hi badhein toh monthly savings nahi badhengi.
+
+55
+00:07:03,781 --> 00:07:15,652
+Conceptual example: +₹10,000 salary, +₹10,000 recurring spend
+= ₹0 change in surplus.
+
+56
+00:07:15,732 --> 00:07:21,197
+Higher salary aur financial progress hamesha ek cheez nahi hoti.
+
+57
+00:07:21,257 --> 00:07:26,702
+Choices ke sath circumstances bhi matter karti hain.
+
+58
+00:07:27,132 --> 00:07:38,776
+Credit card spending power deta hai,
+lekin credit limit aapki income nahi hai.
+
+59
+00:07:38,856 --> 00:07:49,664
+₹20,000 bill par sirf minimum due dene se interest nahi rukta;
+
+60
+00:07:49,724 --> 00:08:00,512
+RBI directions ke mutabik repayment months tak khinch sakta hai.
+
+61
+00:08:00,592 --> 00:08:06,093
+Pending balance hone par interest-free period bhi lose ho sakta hai.
+
+62
+00:08:06,153 --> 00:08:11,633
+Exact rates issuer terms par depend karte hain.
+
+63
+00:08:11,713 --> 00:08:18,094
+Credit available hona aur purchase afford kar paana
+do bilkul alag cheezein hain.
+
+64
+00:08:18,524 --> 00:08:28,202
+Har financial stress ko overspending kehna unfair hai.
+
+65
+00:08:28,262 --> 00:08:37,920
+Health, education aur family dependencies bada hissa leti hain.
+
+66
+00:08:38,000 --> 00:08:56,844
+MoSPI HCES 2023–24: Urban avg MPCE ₹6,996;
+39.68% food aur 60.32% non-food expenditure.
+
+67
+00:08:56,924 --> 00:09:05,733
+Transport (~8.5%), education (~6.0%), medical (~5.9%) non-food mein hain.
+
+68
+00:09:05,793 --> 00:09:14,582
+Yeh national consumption indicator hai, salary ya complete ledger nahi.
+
+69
+00:09:14,662 --> 00:09:22,029
+Middle-class pressure sirf luxury ka result nahi.
+
+70
+00:09:22,089 --> 00:09:29,436
+Family circumstances, cost of living aur income sab matter karte hain.
+
+71
+00:09:29,866 --> 00:09:44,640
+Fictional comparison: ₹1,00,000 par ₹2,000 surplus
+
+72
+00:09:44,700 --> 00:09:59,453
+vs ₹70,000 par ₹15,000 surplus — circumstances alag hote hain.
+
+73
+00:09:59,533 --> 00:10:09,456
+Cash flow, fixed commitments, savings aur emergency buffer
+
+74
+00:10:09,516 --> 00:10:19,418
+sab utne hi zaroori hain jitni monthly salary.
+
+75
+00:10:19,498 --> 00:10:30,025
+Asli flexibility: Emergency manage karna,
+
+76
+00:10:30,085 --> 00:10:40,592
+family ko time dena aur bina constant stress ke jeena.
+
+77
+00:10:40,672 --> 00:10:44,760
+Kyunki paisa kamana zaroori hai.
+
+78
+00:10:44,820 --> 00:10:48,888
+Lekin paiso ki tension se azaad hona bhi utna hi zaroori hai.
+
+79
+00:10:49,318 --> 00:10:56,672
+Aapke according comfortable life ke liye kitni income chahiye?
+
+80
+00:10:56,732 --> 00:11:04,066
+₹50,000, ₹1,00,000, ya usse zyada? Comments mein batayein.
+
+81
+00:11:04,146 --> 00:11:21,527
+Subscribe to The Indian Breakdown.
+Beyond Headlines. Beyond Numbers.

@@ -1,0 +1,42 @@
+# THE INDIAN BREAKDOWN — EPISODE 01
+## Voiceover Narration Script
+
+### SC01 — Hook
+
+Imagine karo. Mahine ki pehli tareekh hai. Aapke phone par notification aata hai: ek lakh rupaye credited. Ek pal ke liye lagta hai ki life finally settle ho rahi hai. Lekin kuch hi dinon mein home loan, car loan, school fees aur ghar ke kharche shuru ho jaate hain. Mahine ke aakhri din aap bank balance check karte ho. Sirf do hazaar rupaye. Sawaal yeh hai: agar ek lakh rupaye mahina kamane ke baad bhi financial tension khatam nahi hoti, toh aakhir problem kahan hai? Kya salary kam hai? Kya mehngai zyada hai? Ya financial commitments salary se zyada tezi se badh rahi hain? Aaj, The Indian Breakdown par, hum isi sawaal ki sachchai samjhenge.
+
+### SC02 — Salary is not financial freedom
+
+Sabse pehle ek cheez clear karte hain. Ek lakh rupaye ki monthly salary India mein koi chhoti salary nahi hai. Government ke PLFS 2025 ke according regular salaried employment mein male employees ki average earnings chaubees hazaar do sau satrah rupaye aur female employees ki average earnings atharah hazaar teen sau tirpan rupaye rahi. Ek lakh ki salary in survey averages se kaafi zyada hai. Lekin ek individual ki financial situation sirf uski salary decide nahi karti. Agar ghar mein doosra earning member nahi hai, bachchon ki education aur parents ki responsibility hai, aur home loan bhi chal raha hai, toh income par kai log depend kar sakte hain. Doosre insaan ki salary kam hote hue bhi responsibilities comparatively kam ho sakti hain. Sirf salary ka number dekhkar kisi ko financially secure ya insecure kehna sahi nahi hai. Salary batati hai ki aap kitna kama rahe ho; cash flow batata hai ki commitments poori karne ke baad kitna bachta hai.
+
+### SC03 — Actual cash-flow illustration
+
+Chaliye ek fictional example se samajhte hain. Miliye Amit se, jiski monthly take-home salary ek lakh rupaye hai. Home loan ki EMI athaais hazaar. Car loan ki baarah hazaar. Personal loan ki aath hazaar. Sirf teen loans mein adtaalees hazaar rupaye committed. Ab baaki baavan hazaar. Baarah hazaar ghar aur grocery, chaar hazaar utilities, chhe hazaar transport, aath hazaar education. Parents ki help paanch hazaar, insurance aur healthcare provision paanch hazaar. Personal aur doosre irregular expenses mila kar das hazaar aur. Total expenditure atthaanve hazaar rupaye. Remaining balance do hazaar. Ab imagine karo ki ek unexpected medical ya car repair expense pandrah hazaar rupaye ka aa jaaye. Monthly cash flow mein terah hazaar ka gap ho jayega. Agar emergency savings available nahi hain, toh funding ki zaroorat pad sakti hai. Amit ki salary achhi hai, lekin uska financial buffer bahut chhota hai. Is example mein humne actual survey average ka claim nahi kiya; yeh sirf dekhne ke liye hai ki fixed commitments ka impact kaise hota hai.
+
+### SC04 — Inflation
+
+Humari financial situation par ek silent factor impact karta hai: inflation, yaani mehngai. November 2026 ke official government data mein retail inflation 6.17 percent aur food inflation 9.04 percent thi. Ye provisional year-on-year figures hain. Ab ek simple illustrative example. Agar pichhle saal kisi food basket ki cost das hazaar thi aur precisely 9.04 percent badhti, toh ab das hazaar nau sau chaar rupaye lagte. Zaroori nahi ki aapka personal grocery bill exactly itna badha ho. Har item aur household ka experience alag hota hai. Lekin concept important hai: jab prices badhti hain, toh same rupee amount se samaan khareedne ki capacity kam ho sakti hai. Jab expenses income se zyada tezi se badhte hain, toh monthly pressure bhi badhta hai. Chhote-chhote changes poore saal mein accumulate ho sakte hain aur ek din budget mein unka impact clearly dikhne lagta hai.
+
+### SC05 — Debt and EMI commitments
+
+Ab un teen letters ki baat karte hain jo kai salaried households ke budget ka important hissa hain: E-M-I. Ghar, car, mobile aur appliances ke liye financing available hai. Isse ek bada expense aasaan installments mein divide ho sakta hai. Lekin har nayi EMI future income ka ek hissa pehle se commit kar deti hai. RBI ke June 2026 Financial Stability Report ke according September 2025 ke end tak India ka household debt GDP ke 45.5 percent ke barabar tha. March 2026 mein non-housing retail loans household borrowings ka 58.4 percent hissa the. Pehla number yeh nahi kehta ki har family apni salary ka 45.5 percent loan mein de rahi hai. Yeh country-level indicator hai. Loans education, housing, business aur emergencies ke liye meaningful bhi ho sakte hain. Pressure tab create hota hai jab combined payments baaki zaroori expenses poore karne ke liye bahut kam cash chhodti hain. Ek EMI individually affordable lag sakti hai, lekin kai commitments ek saath budget ko tight kar sakte hain.
+
+### SC06 — Lifestyle inflation
+
+Jab pehli salary aati hai, humari requirements comparatively simple ho sakti hain. Jaise income increase hoti hai, waise hum lifestyle upgrade kar sakte hain. Better phone, restaurants, vacations, car aur ghar. Isse lifestyle inflation kaha jaata hai. Apni life improve karna galat nahi hai. Mehnat karte hi isliye hain ki apni aur family ki life better bana sakein. Lekin agar har salary increment ke saath expenses utne hi increase ho jaayein, toh higher income ke baad bhi monthly savings nahi badhegi. Maan lo salary das hazaar rupaye badhi aur recurring expenses bhi das hazaar badhe. On paper salary badhi, lekin financial flexibility wahi rahi. Isliye higher salary aur financial progress hamesha ek hi cheez nahi hoti. Humare choices ke saath circumstances bhi matter karti hain.
+
+### SC07 — Credit card illusion
+
+Credit card available hone par bank account mein paise na hote hue bhi purchases karne ki ability mil sakti hai. Lekin credit limit income nahi hai. Agar bill bees hazaar rupees hai, toh minimum due dene se baaki outstanding par interest zaroori nahi ki ruk jaaye. RBI ke directions banks se require karte hain ki consumers ko minimum-payment repayments ke lamba chalne aur outstanding balance par interest ke implications samjhaye jaayein. Previous balance pending hone par interest-free period bhi lose ho sakta hai. Exact interest aur repayment issuer terms par depend karte hain. Credit ki availability aur kisi purchase ko financially afford karna alag cheezein hain.
+
+### SC08 — Not everything is a discipline problem
+
+Har financial problem ko overspending ka result kehna unfair hoga. Kabhi ek earning member par poori family depend karti hai. Kabhi health problems hoti hain ya education aur essential expenses hi income ka bada hissa le lete hain. Government ke HCES 2023–24 mein urban India ka average monthly consumption per person 6,996 rupees estimate hua. Iska lagbhag 40 percent food aur 60 percent non-food expenditure tha. Transport, education, medical, housing rent aur doosri services non-food items mein included hain. Yeh national average consumption indicator hai, kisi specific family ka required budget ya complete expense ledger nahi. Isliye middle-class financial pressure ko luxury lifestyle ka hi result mat samjho. Personal decisions ke saath family circumstances, cost of living aur employment income bhi important hain.
+
+### SC09 — The final breakdown
+
+Ab original sawaal par wapas aate hain. Kya ek lakh rupees salary enough hai? Iska universal answer nahi hai. Ek hypothetical person ek lakh kama kar do hazaar bacha raha hai. Doosra sattar hazaar kama kar pandrah hazaar bacha raha hai. Dono ki financial responsibilities aur circumstances alag ho sakti hain. Salary important hai. Lekin cash flow, fixed commitments, existing savings aur unexpected expenses handle karne ki capacity bhi zaroori hain. Financial success sirf is baat se define nahi hoti ki hum mahine mein kitna kamate hain. Is baat se bhi ho sakti hai ki life ke important decisions lene ki kitni flexibility hai. Kya hum emergency manage kar sakte hain? Kya family ko quality time de sakte hain? Kya hum har waqt paise ki tension ke bina apni life enjoy kar sakte hain? Kyunki paisa kamana zaroori hai. Lekin paiso ki tension se azaad hona bhi utna hi zaroori hai.
+
+### SC10 — Outro
+
+Aapke according ek middle-class family ko comfortable life ke liye kitni monthly income chahiye? Pachaas hazaar, ek lakh, ya usse bhi zyada? Apni opinion comments mein share kijiye. Agar aap India ke business, economy aur society ke peeche ki kahaniyon ko samajhna chahte hain, The Indian Breakdown ko subscribe karein. Milte hain agli kahani mein. Beyond Headlines. Beyond Numbers.
